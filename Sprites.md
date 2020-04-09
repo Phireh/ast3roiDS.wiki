@@ -22,6 +22,7 @@ Every file with `t3s` extension in the `gfx/` folder is read at compile time by 
 * `--atlas` tells the program to create a spritesheet.
 * `-f rgba8888` stands for 32-bit RGBA color format (the default).
 * `-z auto` enables the best available compression method.
+
 ## Output files
 After succesful compilation of the program, the following files should be created for every `<name>.t3s` input file:
 * `build/<name>.h`: contains the indexes of the different sprites. **NOTE**: These symbols are not visible to other files *unless* you `#import` them.
