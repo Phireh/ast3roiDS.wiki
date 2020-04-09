@@ -70,3 +70,6 @@ Make sure that the following function calls have been made:
 
 ### Tex3ds
 * [Tex3ds options and overview](https://github.com/devkitPro/tex3ds/blob/master/README.md#tex3ds--mkbcfnt)
+
+# Possible errors
+The makefile assumes that `$DEVKITPRO` is correctly configured and that `$DEVKITPRO/tools/bin` is part of your `$PATH`. If you get weird, unhelpful errors please make sure that both are set, that you can run `tex3ds` manually and that your enviroment variables are correctly being exported while executing `make`.
