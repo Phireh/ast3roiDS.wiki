@@ -48,6 +48,7 @@ Make sure that the following function calls have been made:
 ### Useful attributes
 * `<sprite-name>.params.pos.w`: width of sprite.
 * `<sprite-name>.params.pos.h`: height of sprite.
+
 ### Useful functions
 * `C2D_SpriteSetCenter(&<sprite-name>, x, y)`: sets the center of the sprite for drawing and rotation between [0,1]f. Should only be called once.
 * `C2D_SpriteSetRotation(&<sprite-name>, radians)`: rotates by x radians.
