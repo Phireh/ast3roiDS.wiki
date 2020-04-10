@@ -38,3 +38,9 @@ However, when using `C2D_Text` and its drawing routines the usual `printf()` fun
 Simulating the usage of `sprintf` with primitive tools is daunting, error-prone and leads to messy, slow code. Keeping value of the sign, taking account of the precision in digits, etc are all non-trivial tasks.
 ## The solution
 The best way to deal with a lack of useful `sprintf` is using an alternative implementation, such as the one provided in the excellent [STB library](https://github.com/nothings/stb/blob/master/stb_sprintf.h)
+
+# Documentation
+* [STB library](https://github.com/nothings/stb/blob/master/README.md)
+* [text.h headers](https://citro2d.devkitpro.org/text_8h_source.html)
+* [Text signature](https://citro2d.devkitpro.org/structC2D__Text.html)
+* [Text drawing functions](https://citro2d.devkitpro.org/group__Text.html)
