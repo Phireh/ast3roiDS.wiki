@@ -26,10 +26,15 @@ C2D_DrawText(&text, C2D_WithColor, x, y, z, scalex, scaley, COLOR);
 ```
 Please note that calling the drawing function without the `C2D_WithColor` flag and color will render black text, which may not be visible on screen. Also note that the `z` coordinate may render text *behind other objects*.
 
+# Useful functions
+* `C2D_TextGetDimensions(&<text-object>, scaleX, scaleY, &<out-width>, &<out-height>)`: Returns the space that would be taken by drawing the text in the given scale.
+
 # Printing floats
 ## Context
 When using `InitConsole()` to initialize a non-drawing screen, `printf()` can be used with its full functionality to print on screen as if it were *stdout* in a normal program.
 
-However, when using `C2D_Text` and its drawing routines the usual `printf()` function is not available. One alternative is to create a local char buffer to store text and make use of the op...
+However, when using `C2D_Text` and its drawing routines the usual `printf()` function is not available. One alternative is to create a local char buffer to store text and make use of the operation `modff` to carefully construct a representation of the floating value using two integers and a sign character.
 ## The problem
-`printf`
+Simulating the usage of `sprintf` with primitive tools is daunting, error-prone and leads to messy, slow code. Keeping value of the sign, taking account of the precision in digits, etc are all non-trivial tasks.
+## The solution
+The best way to deal with a lack of useful `sprintf` is using an alternative implementation, such as the one provided in the excellent [STB library](https://github.com/nothings/stb/blob/master/stb_sprintf.h)
